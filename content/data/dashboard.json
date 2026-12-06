@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T02:57:26.639Z",
+  "updatedAt": "2026-12-06T02:28:44.586Z",
   "session": {
     "current": 221,
     "latestInDb": 222,
@@ -24,7 +24,7 @@
       "submitted": 144,
       "passed": 78
     },
-    "asOf": "2026-12-05",
+    "asOf": "2026-12-06",
     "sourceUrl": "https://github.com/smartnews-smri/house-of-representatives",
     "sourceName": "スマートニュース 国会議案DB（衆議院 議案情報より）"
   },
